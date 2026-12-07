@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
     s.name             = 'AppsFlyerFramework'
-    s.version          = '7.0.4'
+    s.version          = '7.1.0'
     s.summary          = 'AppsFlyer iOS SDK'
 
     s.description      = <<-DESC
@@ -18,8 +18,8 @@ Pod::Spec.new do |s|
 
 
     s.source       = {
-        http: "https://github.com/AppsFlyerSDK/AppsFlyerFramework/releases/download/7.0.4/AppsFlyerLib-Binaries.zip",
-        sha256: "121a087c8d0dace2e8a68a80529973daa3e8c49af81077e964d260e70dae6a7e"
+        http: "https://github.com/AppsFlyerSDK/AppsFlyerFramework/releases/download/7.1.0/AppsFlyerLib-Binaries.zip",
+        sha256: "c105c2003ed5a0d57456fa55987d4e498fac88c377d7a50169b26c71415c458d"
     }
 
     s.ios.deployment_target = '12.0'
